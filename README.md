@@ -2,11 +2,18 @@
 
 Dieses Repository enthält Materialien für einen Python-Einführungskurs auf Deutsch mit interaktiven Jupyter Notebooks und Übungsdatensätzen.
 
+## 🚀 Kursordner einrichten
+
+**[→ Kursordner in Google Drive einrichten (Colab)](https://colab.research.google.com/github/ralf-42/Python_Intro/blob/main/01_notebook/B000_Kursordner_einrichten.ipynb)**
+
+Das Notebook legt Notebooks, Daten, Skript und Python-Module im eigenen Google Drive ab, ohne Herunterladen und Entpacken.
+
 ## 📁 Projektstruktur
 
 ```
 Python_Intro/
 ├── 01_notebook/                    # Jupyter Notebooks
+│   ├── B000_Kursordner_einrichten.ipynb # Kursordner in Google Drive anlegen
 │   ├── B101_Intro_Python.ipynb     # Python-Grundlagen (Basis)
 │   ├── T101_Intro_Python.ipynb     # Python-Grundlagen (Tutorial)
 │   └──X101_Exkurse_Python.ipynb   # Exkurse & Vertiefungen
@@ -32,6 +39,7 @@ Python_Intro/
 
 | Notebook | Typ | Beschreibung |
 |----------|-----|--------------|
+| `B000_Kursordner_einrichten.ipynb` | Einrichtung | Legt den Kursordner im eigenen Google Drive an |
 | `B101_Intro_Python.ipynb` | Basis | Python-Grundlagen — Hauptnotebook für den Kurs |
 | `T101_Intro_Python.ipynb` | Tutorial | Tutorial-Version mit Schritt-für-Schritt-Anleitungen |
 | `X101_Exkurse_Python.ipynb` | Exkurs | Vertiefende Themen und Exkurse |
@@ -91,4 +99,4 @@ Die **Kursmaterialien** (z. B. Folien, Texte, Grafiken) sind unter der [CC BY 4.
 
 ---
 
-**Stand:** Oktober 2026     
+**Stand:** Dezember 2026     
